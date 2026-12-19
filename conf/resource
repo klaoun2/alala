@@ -1,0 +1,13 @@
+{
+  "port-config": {
+    "protocol-file": "app/php85.sc"
+  },
+  "usr-local-linker": {
+    "bin": [
+      "bin/php85",
+      "bin/php85-cgi",
+      "bin/php-config85",
+      "bin/phpize85"
+    ]
+  }
+}

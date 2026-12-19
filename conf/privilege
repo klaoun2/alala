@@ -1,0 +1,7 @@
+{
+  "defaults": {
+    "run-as": "package"
+  },
+  "username": "sc-php85",
+  "groupname": "synocommunity"
+}
