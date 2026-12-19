@@ -1,2 +1,2 @@
 # alala
-php
+php 8.5
